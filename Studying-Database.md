@@ -1,1 +1,0 @@
-This project is what I did after studying oracle 11g. _(December 09, 2016)_
