@@ -1,3 +1,1 @@
-This project is what I did after studying oracle 11g.
-
-- December 09, 2016
+This project is what I did after studying oracle 11g. _December 09, 2016_
